@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA لوحة المراقبة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-theme="light" data-page="dashboard" data-public="true">
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="logo">
+          <img src="assets/images/LOGO.png" alt="AURA" class="logo-img" />
+          <span>AURA</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" data-translate="الواجهة">الواجهة</a>
+          <a href="dashboard.html" data-translate="لوحة المراقبة">لوحة المراقبة</a>
+          <a href="case.html" data-translate="تفاصيل الحالة">تفاصيل الحالة</a>
+          <a href="map.html" data-translate="خريطة الموقع">خريطة الموقع</a>
+          <a href="cases.html" data-translate="سجل الحالات">سجل الحالات</a>
+          <a href="admin.html" data-translate="لوحة الإدارة">لوحة الإدارة</a>
+        </nav>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="toggle" data-lang-toggle aria-label="Toggle Language">
+            <span>🌐</span>
+            <span data-lang="ar">EN</span>
+            <span data-lang="en" style="display: none;">AR</span>
+          </button>
+          <button class="toggle" data-theme-toggle aria-label="تبديل النمط">
+            <span>🌙</span>
+            <span data-lang="ar">داكن</span>
+            <span data-lang="en" style="display: none;">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container dashboard-layout">
+        <div class="glass card">
+          <div class="status-row">
+            <div>
+              <h2 class="section-title" data-translate="لوحة المراقبة - حالة طارئة">لوحة المراقبة - حالة طارئة</h2>
+              <p class="section-subtitle" data-translate="إنذار طارئ مع رصد تلقائي للحشود والازدحام على البوابات.">إنذار طارئ مع رصد تلقائي للحشود والازدحام على البوابات.</p>
+            </div>
+            <button class="btn alert" data-dispatch data-translate="إرسال الفريق الطبي">إرسال الفريق الطبي</button>
+          </div>
+        </div>
+
+        <div class="top-bar">
+          <div class="stat glass card">
+            <h3 data-count="10">10</h3>
+            <p data-translate="إجمالي الكاميرات">إجمالي الكاميرات</p>
+          </div>
+          <div class="stat glass card">
+            <h3 data-count="2">2</h3>
+            <p data-translate="تنبيهات نشطة">تنبيهات نشطة</p>
+          </div>
+          <div class="stat glass card">
+            <h3 data-count="12">12</h3>
+            <p data-translate="تم حلها اليوم">تم حلها اليوم</p>
+          </div>
+          <div class="stat glass card">
+            <h3 data-count="38" data-suffix="ث">38ث</h3>
+            <p data-translate="متوسط الاستجابة">متوسط الاستجابة</p>
+          </div>
+        </div>
+
+        <div class="glass card">
+          <div class="status-row">
+            <div>
+              <span class="badge alert" data-translate="حالة طارئة">حالة طارئة</span>
+              <h3 data-translate="ارتفاع مفاجئ في كثافة الحشود مع رصد سقوط">ارتفاع مفاجئ في كثافة الحشود مع رصد سقوط</h3>
+              <p class="section-subtitle" data-translate="الموقع: بوابة 3 · المدرج الشرقي · 19:42">الموقع: بوابة 3 · المدرج الشرقي · 19:42</p>
+            </div>
+            <span class="tag" data-translate="أولوية 1">أولوية 1</span>
+          </div>
+        </div>
+
+        <div class="camera-grid">
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/بوابة الدخول.jpeg" alt="كاميرا بوابة الدخول - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 21 · الساحة الخارجية">كاميرا 21 · الساحة الخارجية</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/WhatsApp Image 2026-02-07 at 4.07.46 PM.jpeg" alt="كاميرا قاعة المعارض - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 07 · قاعة المعارض">كاميرا 07 · قاعة المعارض</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/WhatsApp Image 2026-02-07 at 4.09.10 PM.jpeg" alt="كاميرا بوابة كبار الزوار - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 10 · بوابة كبار الزوار">كاميرا 10 · بوابة كبار الزوار</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/اليمين.jpeg" alt="كاميرا المدرج الأيمن - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 18 · المدرج الأيمن">كاميرا 18 · المدرج الأيمن</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/WhatsApp Image 2026-02-07 at 4.01.48 PM.jpeg" alt="كاميرا نقطة الإسعاف - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge alert" data-translate="تنبيه">تنبيه</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 29 · الساحة الخارجية الشمالية">كاميرا 29 · الساحة الخارجية الشمالية</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/WhatsApp Image 2026-02-07 at 4.05.38 PM.jpeg" alt="كاميرا بوابة دخول الدراسات العليا - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 05 · بوابة دخول الدراسات العليا">كاميرا 05 · بوابة دخول الدراسات العليا</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/كلاس G33.jpeg" alt="كاميرا كلاس G33 - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 33 · كلاس G33">كاميرا 33 · كلاس G33</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/المسرح.jpeg" alt="كاميرا المسرح - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge normal" data-translate="طبيعي">طبيعي</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 25 · المسرح">كاميرا 25 · المسرح</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/اشتباه .png" alt="اشتباه - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge alert" data-translate="اشتباه">اشتباه</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 16 · حالة اشتباه">كاميرا 16 · حالة اشتباه</p>
+            </div>
+          </div>
+          <div class="glass card camera-card" data-camera-card>
+            <img src="assets/images/اشتباه .png" alt="اشتباه خطر - جامعة الملك سعود" />
+            <div class="content">
+              <div class="status-row">
+                <span class="badge alert" data-translate="اشتباه خطر">اشتباه خطر</span>
+                <span class="tag" data-translate="جامعة الملك سعود">جامعة الملك سعود</span>
+              </div>
+              <p class="section-subtitle" data-translate="كاميرا 20 · اشتباه خطر">كاميرا 20 · اشتباه خطر</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" data-toast></div>
+
+    <button class="btn support-btn" data-support-trigger>طلب دعم</button>
+    <div class="support-modal" data-support-modal>
+      <div class="glass card" style="width: min(520px, 92%);">
+        <div class="status-row">
+          <h3>طلب دعم</h3>
+          <button class="btn secondary" data-support-close>إغلاق</button>
+        </div>
+        <form class="form-grid" data-support-form>
+          <input class="input" name="title" placeholder="عنوان الطلب" required />
+          <select class="input" name="category">
+            <option value="نظام">نظام</option>
+            <option value="تنبيه">تنبيه</option>
+            <option value="كاميرات">كاميرات</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+          <textarea class="input" name="description" rows="4" placeholder="وصف المشكلة" required></textarea>
+          <input class="input" name="attachment" type="file" accept="image/*,video/*,.pdf" />
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
+

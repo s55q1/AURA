@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA لوحة الإدارة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-theme="light" data-page="admin" data-required-roles="CEO">
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="logo">
+          <img src="assets/images/LOGO.png" alt="AURA" class="logo-img" />
+          <span>AURA</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" data-translate="الواجهة">الواجهة</a>
+          <a href="dashboard.html" data-translate="لوحة المراقبة">لوحة المراقبة</a>
+          <a href="case.html" data-translate="تفاصيل الحالة">تفاصيل الحالة</a>
+          <a href="map.html" data-translate="خريطة الموقع">خريطة الموقع</a>
+          <a href="cases.html" data-translate="سجل الحالات">سجل الحالات</a>
+          <a href="admin.html" data-translate="لوحة الإدارة">لوحة الإدارة</a>
+        </nav>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="toggle" data-lang-toggle aria-label="Toggle Language">
+            <span>🌐</span>
+            <span data-lang="ar">EN</span>
+            <span data-lang="en" style="display: none;">AR</span>
+          </button>
+          <button class="toggle" data-theme-toggle aria-label="تبديل النمط">
+            <span>🌙</span>
+            <span data-lang="ar">داكن</span>
+            <span data-lang="en" style="display: none;">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass card">
+          <h2 class="section-title" data-translate="لوحة الإدارة">لوحة الإدارة</h2>
+          <p class="section-subtitle" data-translate="إعداد الوصول للنظام والكاميرات وسياسات التنبيه.">إعداد الوصول للنظام والكاميرات وسياسات التنبيه.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container admin-grid">
+        <div class="glass card fade-in admin-card">
+          <div class="admin-card-icon">📹</div>
+          <h3 data-translate="إدارة الكاميرات">إدارة الكاميرات</h3>
+          <p class="section-subtitle" data-translate="إضافة مناطق جديدة وتحديد التغطية وضبط الحساسية.">إضافة مناطق جديدة وتحديد التغطية وضبط الحساسية.</p>
+          <div class="admin-card-stats">
+            <span class="admin-stat">
+              <strong>128</strong>
+              <small data-translate="كاميرا نشطة">كاميرا نشطة</small>
+            </span>
+          </div>
+          <button class="btn" data-translate="فتح الإعدادات">فتح الإعدادات</button>
+        </div>
+        <div class="glass card fade-in admin-card">
+          <div class="admin-card-icon">👥</div>
+          <h3 data-translate="إدارة المستخدمين">إدارة المستخدمين</h3>
+          <p class="section-subtitle" data-translate="التحكم بالأدوار والصلاحيات وجداول المناوبات.">التحكم بالأدوار والصلاحيات وجداول المناوبات.</p>
+          <div class="admin-card-stats">
+            <span class="admin-stat">
+              <strong>24</strong>
+              <small data-translate="مستخدم نشط">مستخدم نشط</small>
+            </span>
+          </div>
+          <button class="btn" data-translate="دعوة مستخدمين">دعوة مستخدمين</button>
+        </div>
+        <div class="glass card fade-in admin-card">
+          <div class="admin-card-icon">⚙️</div>
+          <h3 data-translate="إعدادات التنبيه">إعدادات التنبيه</h3>
+          <p class="section-subtitle" data-translate="ضبط العتبات وقواعد التصعيد وقوالب الاستجابة.">ضبط العتبات وقواعد التصعيد وقوالب الاستجابة.</p>
+          <div class="admin-card-stats">
+            <span class="admin-stat">
+              <strong>12</strong>
+              <small data-translate="قاعدة نشطة">قاعدة نشطة</small>
+            </span>
+          </div>
+          <button class="btn" data-translate="تعديل القواعد">تعديل القواعد</button>
+        </div>
+        <div class="glass card fade-in admin-card">
+          <div class="admin-card-icon">📊</div>
+          <h3 data-translate="التقارير">التقارير</h3>
+          <p class="section-subtitle" data-translate="عرض اتجاهات الحوادث ومؤشرات الاستجابة وصحة النظام.">عرض اتجاهات الحوادث ومؤشرات الاستجابة وصحة النظام.</p>
+          <div class="admin-card-stats">
+            <span class="admin-stat">
+              <strong>156</strong>
+              <small data-translate="تقرير هذا الشهر">تقرير هذا الشهر</small>
+            </span>
+          </div>
+          <button class="btn" data-translate="توليد تقرير">توليد تقرير</button>
+        </div>
+      </div>
+    </section>
+
+    <button class="btn support-btn" data-support-trigger>طلب دعم</button>
+    <div class="support-modal" data-support-modal>
+      <div class="glass card" style="width: min(520px, 92%);">
+        <div class="status-row">
+          <h3>طلب دعم</h3>
+          <button class="btn secondary" data-support-close>إغلاق</button>
+        </div>
+        <form class="form-grid" data-support-form>
+          <input class="input" name="title" placeholder="عنوان الطلب" required />
+          <select class="input" name="category">
+            <option value="نظام">نظام</option>
+            <option value="تنبيه">تنبيه</option>
+            <option value="كاميرات">كاميرات</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+          <textarea class="input" name="description" rows="4" placeholder="وصف المشكلة" required></textarea>
+          <input class="input" name="attachment" type="file" accept="image/*,video/*,.pdf" />
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
+

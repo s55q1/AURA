@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA النموذج التفاعلي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-theme="light" data-page="landing" data-public="true">
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="logo">
+          <img src="assets/images/LOGO.png" alt="AURA" class="logo-img" />
+          <span>AURA</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" data-translate="الواجهة">الواجهة</a>
+          <a href="dashboard.html" data-translate="لوحة المراقبة">لوحة المراقبة</a>
+          <a href="case.html" data-translate="تفاصيل الحالة">تفاصيل الحالة</a>
+          <a href="map.html" data-translate="خريطة الموقع">خريطة الموقع</a>
+          <a href="cases.html" data-translate="سجل الحالات">سجل الحالات</a>
+          <a href="admin.html" data-translate="لوحة الإدارة">لوحة الإدارة</a>
+        </nav>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="toggle" data-lang-toggle aria-label="Toggle Language">
+            <span>🌐</span>
+            <span data-lang="ar">EN</span>
+            <span data-lang="en" style="display: none;">AR</span>
+          </button>
+          <button class="toggle" data-theme-toggle aria-label="تبديل النمط">
+            <span>🌙</span>
+            <span data-lang="ar">داكن</span>
+            <span data-lang="en" style="display: none;">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card glass card fade-in">
+          <div class="hero-video">
+            <video autoplay muted loop playsinline>
+              <source src="assets/images/فديو اللايف.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+        <div>
+          <span class="badge" data-translate="ذكاء اصطناعي للطوارئ">ذكاء اصطناعي للطوارئ</span>
+          <h1 data-translate="AURA – ذكاء يكتشف الطوارئ قبل أن يلاحظها البشر">AURA – ذكاء يكتشف الطوارئ قبل أن يلاحظها البشر</h1>
+          <p data-translate="نظام رؤية حاسوبية لحماية الفعاليات بشكل فوري.">نظام رؤية حاسوبية لحماية الفعاليات بشكل فوري.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#live-preview" data-translate="عرض تجريبي">عرض تجريبي</a>
+            <a class="btn secondary" href="dashboard.html" data-translate="فتح لوحة المراقبة">فتح لوحة المراقبة</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+        <div class="glass card fade-in">
+          <h3 data-translate="المشكلة">المشكلة</h3>
+          <p class="section-subtitle" data-translate="الفعاليات الضخمة تواجه صعوبة في رصد الانهيارات والازدحام والحالات الطبية بالوقت المناسب.">الفعاليات الضخمة تواجه صعوبة في رصد الانهيارات والازدحام والحالات الطبية بالوقت المناسب.</p>
+          <span class="tag" data-translate="مخاطر السلامة">مخاطر السلامة</span>
+        </div>
+        <div class="glass card fade-in">
+          <h3 data-translate="الحل">الحل</h3>
+          <p class="section-subtitle" data-translate="AURA يدمج الرؤية الحاسوبية والتحليلات التنبؤية لتنبيه الفريق قبل تصاعد الحوادث.">AURA يدمج الرؤية الحاسوبية والتحليلات التنبؤية لتنبيه الفريق قبل تصاعد الحوادث.</p>
+          <span class="tag" data-translate="ذكاء فوري">ذكاء فوري</span>
+        </div>
+        <div class="glass card fade-in">
+          <h3 data-translate="الأثر">الأثر</h3>
+          <p class="section-subtitle" data-translate="استجابة أسرع، مسارات محسنة، ورؤية موحدة لفرق التشغيل.">استجابة أسرع، مسارات محسنة، ورؤية موحدة لفرق التشغيل.</p>
+          <span class="tag" data-translate="تحكم تشغيلي">تحكم تشغيلي</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-translate="كيف يعمل النظام">كيف يعمل النظام</h2>
+        <p class="section-subtitle" data-translate="من التقاط الكاميرات حتى إنهاء الحالة، يحافظ AURA على تنسيق فرق السلامة.">من التقاط الكاميرات حتى إنهاء الحالة، يحافظ AURA على تنسيق فرق السلامة.</p>
+        <div class="steps">
+          <div class="glass card step fade-in">
+            <div class="step-icon">1</div>
+            <div>
+              <h4 data-translate="الالتقاط">الالتقاط</h4>
+              <p class="section-subtitle" data-translate="ربط كاميرات الملاعب والمعارض والمهرجانات في لوحة واحدة.">ربط كاميرات الملاعب والمعارض والمهرجانات في لوحة واحدة.</p>
+            </div>
+          </div>
+          <div class="glass card step fade-in">
+            <div class="step-icon">2</div>
+            <div>
+              <h4 data-translate="التحليل">التحليل</h4>
+              <p class="section-subtitle" data-translate="نماذج الرؤية الحاسوبية ترصد الكثافة والإشارات غير الطبيعية.">نماذج الرؤية الحاسوبية ترصد الكثافة والإشارات غير الطبيعية.</p>
+            </div>
+          </div>
+          <div class="glass card step fade-in">
+            <div class="step-icon">3</div>
+            <div>
+              <h4 data-translate="الاستجابة">الاستجابة</h4>
+              <p class="section-subtitle" data-translate="تنبيهات فورية تفعّل إجراءات الاستجابة مع توجيه مباشر على الخريطة.">تنبيهات فورية تفعّل إجراءات الاستجابة مع توجيه مباشر على الخريطة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="live-preview">
+      <div class="container">
+        <h2 class="section-title" data-translate="معاينات مباشرة">معاينات مباشرة</h2>
+        <p class="section-subtitle" data-translate="استعرض التجارب عبر المراقبة والتنبيهات والاستجابة.">استعرض التجارب عبر المراقبة والتنبيهات والاستجابة.</p>
+        <div class="grid-4">
+          <div class="glass card preview-card fade-in">
+            <div class="preview-actions" style="display: flex; gap: 10px; margin-bottom: 12px;">
+              <button class="btn" data-translate="إظهار أفضل مسار">إظهار أفضل مسار</button>
+              <button class="btn alert" data-translate="إرسال للطاقم الطبي">إرسال للطاقم الطبي</button>
+            </div>
+            <img src="assets/images/تنبيه اكيد .png" alt="تنبيه أكيد" />
+            <div class="content">
+              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                <span class="badge alert" style="display: inline-block; width: auto;">تنبيه أكيد</span>
+              </div>
+              <p class="section-subtitle" style="margin: 0;">كاميرا 20 · تنبيه أكيد</p>
+            </div>
+          </div>
+          <div class="glass card preview-card fade-in">
+            <div class="preview-actions" style="display: flex; gap: 10px; margin-bottom: 12px;">
+              <button class="btn" data-translate="إظهار أفضل مسار">إظهار أفضل مسار</button>
+              <button class="btn alert" data-translate="إرسال للطاقم الطبي">إرسال للطاقم الطبي</button>
+            </div>
+            <img src="assets/images/اشتباه .png" alt="اشتباه" />
+            <div class="content">
+              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                <span class="badge alert" style="display: inline-block; width: auto;">اشتباه</span>
+              </div>
+              <p class="section-subtitle" style="margin: 0;">كاميرا 16 · حالة اشتباه</p>
+            </div>
+          </div>
+          <div class="glass card preview-card fade-in">
+            <div class="preview-actions" style="display: flex; gap: 10px; margin-bottom: 12px;">
+              <button class="btn" data-translate="إظهار أفضل مسار">إظهار أفضل مسار</button>
+              <button class="btn alert" data-translate="إرسال للطاقم الطبي">إرسال للطاقم الطبي</button>
+            </div>
+            <img src="assets/images/تنبيه اكيد .png" alt="تنبيه أكيد" />
+            <div class="content">
+              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                <span class="badge alert" style="display: inline-block; width: auto;">تنبيه أكيد</span>
+              </div>
+              <p class="section-subtitle" style="margin: 0;">كاميرا 20 · تنبيه أكيد</p>
+            </div>
+          </div>
+          <div class="glass card preview-card fade-in">
+            <div class="preview-actions" style="display: flex; gap: 10px; margin-bottom: 12px;">
+              <button class="btn" data-translate="إظهار أفضل مسار">إظهار أفضل مسار</button>
+              <button class="btn alert" data-translate="إرسال للطاقم الطبي">إرسال للطاقم الطبي</button>
+            </div>
+            <img src="assets/images/تنبيه اكيد .png" alt="تنبيه أكيد" />
+            <div class="content">
+              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                <span class="badge alert" style="display: inline-block; width: auto;">تنبيه أكيد</span>
+              </div>
+              <p class="section-subtitle" style="margin: 0;">كاميرا 20 · تنبيه أكيد</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-translate="الفوائد">الفوائد</h2>
+        <p class="section-subtitle" data-translate="AURA يجمع بين الأتمتة والوضوح التشغيلي لفرق الفعاليات.">AURA يجمع بين الأتمتة والوضوح التشغيلي لفرق الفعاليات.</p>
+        <div class="grid-3">
+          <div class="glass card fade-in">
+            <h4 data-translate="تنبيهات تنبؤية">تنبيهات تنبؤية</h4>
+            <p class="section-subtitle" data-translate="رصد الأنماط الحرجة قبل حدوث التأثير بدقائق.">رصد الأنماط الحرجة قبل حدوث التأثير بدقائق.</p>
+          </div>
+          <div class="glass card fade-in">
+            <h4 data-translate="قيادة موحدة">قيادة موحدة</h4>
+            <p class="section-subtitle" data-translate="توحيد البث والمراقبة والتحكم وسجل الحوادث.">توحيد البث والمراقبة والتحكم وسجل الحوادث.</p>
+          </div>
+          <div class="glass card fade-in">
+            <h4 data-translate="استجابة أسرع">استجابة أسرع</h4>
+            <p class="section-subtitle" data-translate="تنسيق الفرق الطبية باستخدام تحديد الموقع الدقيق.">تنسيق الفرق الطبية باستخدام تحديد الموقع الدقيق.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        AURA — نظام ذكي يستخدم الرؤية الحاسوبية والأتمتة لرصد الحوادث والطوارئ في الفعاليات الكبيرة قبل أن يلاحظها البشر، ويرسل تنبيهات فورية للفريق الطبي مع تحديد الموقع وتسجيل الأحداث تلقائياً.
+      </div>
+    </footer>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA المالية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-theme="light" data-page="finance" data-required-roles="FINANCE">
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="logo">
+          <img src="assets/images/LOGO.png" alt="AURA" class="logo-img" />
+          <span>AURA</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" data-translate="الواجهة">الواجهة</a>
+          <a href="dashboard.html" data-translate="لوحة المراقبة">لوحة المراقبة</a>
+          <a href="case.html" data-translate="تفاصيل الحالة">تفاصيل الحالة</a>
+          <a href="map.html" data-translate="خريطة الموقع">خريطة الموقع</a>
+          <a href="cases.html" data-translate="سجل الحالات">سجل الحالات</a>
+          <a href="admin.html" data-translate="لوحة الإدارة">لوحة الإدارة</a>
+        </nav>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="toggle" data-lang-toggle aria-label="Toggle Language">
+            <span>🌐</span>
+            <span data-lang="ar">EN</span>
+            <span data-lang="en" style="display: none;">AR</span>
+          </button>
+          <button class="toggle" data-theme-toggle aria-label="تبديل النمط">
+            <span>🌙</span>
+            <span data-lang="ar">داكن</span>
+            <span data-lang="en" style="display: none;">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass card">
+          <h2 class="section-title">لوحة المالية</h2>
+          <p class="section-subtitle">متابعة المصروفات والعقود وتقارير الدفع.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass card" style="padding: 0;">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>البند</th>
+                <th>المبلغ</th>
+                <th>الحالة</th>
+                <th>التاريخ</th>
+              </tr>
+            </thead>
+            <tbody data-finance-body></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <button class="btn support-btn" data-support-trigger>طلب دعم</button>
+    <div class="support-modal" data-support-modal>
+      <div class="glass card" style="width: min(520px, 92%);">
+        <div class="status-row">
+          <h3>طلب دعم</h3>
+          <button class="btn secondary" data-support-close>إغلاق</button>
+        </div>
+        <form class="form-grid" data-support-form>
+          <input class="input" name="title" placeholder="عنوان الطلب" required />
+          <select class="input" name="category">
+            <option value="نظام">نظام</option>
+            <option value="تنبيه">تنبيه</option>
+            <option value="كاميرات">كاميرات</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+          <textarea class="input" name="description" rows="4" placeholder="وصف المشكلة" required></textarea>
+          <input class="input" name="attachment" type="file" accept="image/*,video/*,.pdf" />
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" data-toast></div>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
+
+

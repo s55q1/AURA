@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA سجل الحالات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-theme="light" data-page="cases" data-required-roles="CEO,SUPPORT">
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="logo">
+          <img src="assets/images/LOGO.png" alt="AURA" class="logo-img" />
+          <span>AURA</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" data-translate="الواجهة">الواجهة</a>
+          <a href="dashboard.html" data-translate="لوحة المراقبة">لوحة المراقبة</a>
+          <a href="case.html" data-translate="تفاصيل الحالة">تفاصيل الحالة</a>
+          <a href="map.html" data-translate="خريطة الموقع">خريطة الموقع</a>
+          <a href="cases.html" data-translate="سجل الحالات">سجل الحالات</a>
+          <a href="admin.html" data-translate="لوحة الإدارة">لوحة الإدارة</a>
+        </nav>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="toggle" data-lang-toggle aria-label="Toggle Language">
+            <span>🌐</span>
+            <span data-lang="ar">EN</span>
+            <span data-lang="en" style="display: none;">AR</span>
+          </button>
+          <button class="toggle" data-theme-toggle aria-label="تبديل النمط">
+            <span>🌙</span>
+            <span data-lang="ar">داكن</span>
+            <span data-lang="en" style="display: none;">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass card">
+          <h2 class="section-title" data-translate="شاشة تسجيل الحالات تلقائيًا">شاشة تسجيل الحالات تلقائيًا</h2>
+          <p class="section-subtitle" data-translate="يقوم AURA بتسجيل الحوادث لحظيًا مع الموقع والحالة والإجراء المتخذ.">يقوم AURA بتسجيل الحوادث لحظيًا مع الموقع والحالة والإجراء المتخذ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass card" style="padding: 0;">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>الحالة</th>
+                <th>الوصف</th>
+                <th>الموقع</th>
+                <th>الوقت</th>
+                <th>الإجراء</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div style="display: flex; align-items: center; gap: 12px;">
+                    <img src="assets/images/اشتباه .png" alt="اشتباه" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px;" />
+                    <span class="badge alert">اشتباه خطر</span>
+                  </div>
+                </td>
+                <td>تم رصد شخص يقوم بحركة غير معتادة (وضع اليد على الرأس).</td>
+                <td>كاميرا 16 · حالة اشتباه</td>
+                <td>19:42</td>
+                <td>
+                  <a class="btn" href="case.html">فتح الحالة</a>
+                  <button class="btn alert" data-dispatch>إرسال الفريق الطبي</button>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="badge normal">مراقبة</span></td>
+                <td>ازدحام متصاعد في الساحة الخارجية</td>
+                <td>كاميرا 21 · الساحة الخارجية</td>
+                <td>19:36</td>
+                <td>
+                  <a class="btn secondary" href="map.html">عرض على الخريطة</a>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="badge normal">تمت المعالجة</span></td>
+                <td>تجمع كثيف في بوابة دخول الدراسات العليا</td>
+                <td>كاميرا 05 · بوابة دخول الدراسات العليا</td>
+                <td>19:30</td>
+                <td>
+                  <a class="btn secondary" href="case.html">تفاصيل</a>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="badge normal">مراقبة</span></td>
+                <td>إيقاع حركة غير طبيعي في الساحة الخارجية الشمالية</td>
+                <td>كاميرا 29 · الساحة الخارجية الشمالية</td>
+                <td>19:18</td>
+                <td>
+                  <a class="btn secondary" href="map.html">عرض على الخريطة</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div style="display: flex; align-items: center; gap: 12px;">
+                    <img src="assets/images/اشتباه .png" alt="اشتباه خطر" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px;" />
+                    <span class="badge alert">اشتباه خطر</span>
+                  </div>
+                </td>
+                <td>تم رصد حالة طارئة تتطلب تدخل فوري.</td>
+                <td>كاميرا 20 · اشتباه خطر</td>
+                <td>18:58</td>
+                <td>
+                  <a class="btn" href="case.html">فتح الحالة</a>
+                  <button class="btn alert" data-dispatch>إرسال الفريق الطبي</button>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="badge normal">تمت المعالجة</span></td>
+                <td>ازدحام مؤقت في المسرح</td>
+                <td>كاميرا 25 · المسرح</td>
+                <td>18:42</td>
+                <td>
+                  <a class="btn secondary" href="map.html">عرض على الخريطة</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" data-toast></div>
+
+    <button class="btn support-btn" data-support-trigger>طلب دعم</button>
+    <div class="support-modal" data-support-modal>
+      <div class="glass card" style="width: min(520px, 92%);">
+        <div class="status-row">
+          <h3>طلب دعم</h3>
+          <button class="btn secondary" data-support-close>إغلاق</button>
+        </div>
+        <form class="form-grid" data-support-form>
+          <input class="input" name="title" placeholder="عنوان الطلب" required />
+          <select class="input" name="category">
+            <option value="نظام">نظام</option>
+            <option value="تنبيه">تنبيه</option>
+            <option value="كاميرات">كاميرات</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+          <textarea class="input" name="description" rows="4" placeholder="وصف المشكلة" required></textarea>
+          <input class="input" name="attachment" type="file" accept="image/*,video/*,.pdf" />
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
+

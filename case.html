@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA تفاصيل الحالة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-theme="light" data-page="case" data-required-roles="CEO,SUPPORT">
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="logo">
+          <img src="assets/images/LOGO.png" alt="AURA" class="logo-img" />
+          <span>AURA</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" data-translate="الواجهة">الواجهة</a>
+          <a href="dashboard.html" data-translate="لوحة المراقبة">لوحة المراقبة</a>
+          <a href="case.html" data-translate="تفاصيل الحالة">تفاصيل الحالة</a>
+          <a href="map.html" data-translate="خريطة الموقع">خريطة الموقع</a>
+          <a href="cases.html" data-translate="سجل الحالات">سجل الحالات</a>
+          <a href="admin.html" data-translate="لوحة الإدارة">لوحة الإدارة</a>
+        </nav>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button class="toggle" data-lang-toggle aria-label="Toggle Language">
+            <span>🌐</span>
+            <span data-lang="ar">EN</span>
+            <span data-lang="en" style="display: none;">AR</span>
+          </button>
+          <button class="toggle" data-theme-toggle aria-label="تبديل النمط">
+            <span>🌙</span>
+            <span data-lang="ar">داكن</span>
+            <span data-lang="en" style="display: none;">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass card">
+          <h2 class="section-title">تفاصيل الحالة</h2>
+          <p class="section-subtitle">رقم الحالة #AUR-2026-021 — ملعب A، المدرج 114</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="display: flex; flex-direction: column; gap: 24px; margin-bottom: 24px;">
+          <div class="glass card case-layout" style="padding: 20px;">
+            <div>
+              <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px;">
+                <span class="badge alert" style="display: inline-block; width: auto;">اشتباه</span>
+                <h3 style="margin: 0;">اشتباه خطر</h3>
+                <p class="section-subtitle" style="margin: 0;">تم رصد شخص يقوم بحركة غير معتادة (وضع اليد على الرأس).</p>
+                <p class="section-subtitle" style="margin: 8px 0 0 0;">كاميرا 16 · حالة اشتباه</p>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span>1</span>
+                  <div>
+                    <strong>18:35</strong>
+                    <p class="section-subtitle">الذكاء الاصطناعي رصد حالة غير طبيعية وأصدر التنبيه.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <span>2</span>
+                  <div>
+                    <strong>18:36</strong>
+                    <p class="section-subtitle">تمت المراجعة وبدء الاستجابة.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <span>3</span>
+                  <div>
+                    <strong>18:38</strong>
+                    <p class="section-subtitle">تم إرسال الفريق الطبي مع توجيه المسار.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="hero-actions" style="margin-top: 18px;">
+                <button class="btn">وضعها قيد التنفيذ</button>
+                <button class="btn alert">تأكيد الحل</button>
+              </div>
+            </div>
+            <div>
+              <img src="assets/images/اشتباه .png" alt="اشتباه خطر" style="width: 100%; height: auto; border-radius: var(--radius);" />
+            </div>
+          </div>
+          <div class="glass card case-layout" style="padding: 20px;">
+            <div>
+              <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px;">
+                <span class="badge alert" style="display: inline-block; width: auto;">تنبيه أكيد</span>
+                <h3 style="margin: 0;">تنبيه أكيد</h3>
+                <p class="section-subtitle" style="margin: 0;">تم التفعيل بسبب رصد شخص ساقط على الأرض يحتاج مساعدة.</p>
+                <p class="section-subtitle" style="margin: 8px 0 0 0;">كاميرا 20 · تنبيه أكيد</p>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span>1</span>
+                  <div>
+                    <strong>19:15</strong>
+                    <p class="section-subtitle">الذكاء الاصطناعي رصد حالة غير طبيعية وأصدر التنبيه.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <span>2</span>
+                  <div>
+                    <strong>19:16</strong>
+                    <p class="section-subtitle">تمت المراجعة وبدء الاستجابة.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <span>3</span>
+                  <div>
+                    <strong>19:18</strong>
+                    <p class="section-subtitle">تم إرسال الفريق الطبي مع توجيه المسار.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="hero-actions" style="margin-top: 18px;">
+                <button class="btn">وضعها قيد التنفيذ</button>
+                <button class="btn alert">تأكيد الحل</button>
+              </div>
+            </div>
+            <div>
+              <img src="assets/images/تنبيه اكيد .png" alt="تنبيه أكيد" style="width: 100%; height: auto; border-radius: var(--radius);" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <button class="btn support-btn" data-support-trigger>طلب دعم</button>
+    <div class="support-modal" data-support-modal>
+      <div class="glass card" style="width: min(520px, 92%);">
+        <div class="status-row">
+          <h3>طلب دعم</h3>
+          <button class="btn secondary" data-support-close>إغلاق</button>
+        </div>
+        <form class="form-grid" data-support-form>
+          <input class="input" name="title" placeholder="عنوان الطلب" required />
+          <select class="input" name="category">
+            <option value="نظام">نظام</option>
+            <option value="تنبيه">تنبيه</option>
+            <option value="كاميرات">كاميرات</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+          <textarea class="input" name="description" rows="4" placeholder="وصف المشكلة" required></textarea>
+          <input class="input" name="attachment" type="file" accept="image/*,video/*,.pdf" />
+          <button class="btn" type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/app.js"></script>
+    <script>
+      // Show appropriate case based on URL parameter
+      const urlParams = new URLSearchParams(window.location.search);
+      const caseType = urlParams.get('type');
+      
+      if (caseType === 'confirmed') {
+        // Show only the confirmed alert case (second card)
+        const firstCard = document.querySelector('.case-layout');
+        if (firstCard) {
+          firstCard.style.display = 'none';
+        }
+      } else if (caseType === 'suspicion') {
+        // Show only the suspicion case (first card)
+        const cards = document.querySelectorAll('.case-layout');
+        if (cards.length > 1) {
+          cards[1].style.display = 'none';
+        }
+      }
+    </script>
+  </body>
+</html>
+
